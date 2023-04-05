@@ -1,10 +1,1 @@
-With the theme of archeology being introduced in the Minecraft 1.20 "Trails & Tales", it has quickly become clear that Mojang sadly only took a small step into the big world that is archeology.
-It is our goal with this mod to improve upon the mechanics introduced in the update and expand the minecraft universe with new stuff to discover while staying true to the nature of the game.
-
-This update introduces many new features (listed below):
-
-1. Structures
-2. Blocks
-3. Items
-4. Artifacts
-5. The Archelogist 
+.
