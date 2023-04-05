@@ -9,8 +9,8 @@ It is our goal with this mod to improve upon the mechanics introduced in the upd
 
 This update introduces many new features:
 
-1. Structures
+1. Artifacts
 2. Blocks
 3. Items
-4. Artifacts
+4. Structures
 5. The Archelogist 
