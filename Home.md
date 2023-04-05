@@ -9,8 +9,8 @@ It is our goal with this mod to improve upon the mechanics introduced in the upd
 
 This update introduces many new features:
 
-1. Artifacts
-2. Blocks
-3. Items
-4. Structures
-5. The Archelogist 
+1. [Artifacts](https://github.com/Pandarix/BetterArcheology/wiki/Artifacts)
+2. [Blocks](https://github.com/Pandarix/BetterArcheology/wiki/Blocks)
+3. [Items](https://github.com/Pandarix/BetterArcheology/wiki/Items)
+4. [Structures](https://github.com/Pandarix/BetterArcheology/wiki/Structures)
+5. [The Archeologist](https://github.com/Pandarix/BetterArcheology/wiki/The-Archeologist)
