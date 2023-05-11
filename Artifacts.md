@@ -18,7 +18,10 @@ It can be crafted using 4 Wood Planks, a Brush and and Artifact Shards.
 It outputs one of the [...] different Identified Artifact, each with their own special powers.
 
 
-## Penetrating Strike ## 
+
+#Enchantments#
+
+### Penetrating Strike ### 
 
 Pentetrating Strike is used on Swords and Sxes and partially ignores Protection Enchantments. The amount can be tweaked in the config.
 
