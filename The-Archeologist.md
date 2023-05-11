@@ -1,1 +1,2 @@
-.
+The Archeologist is a new Villager who is very interested in the long lost structures, that were discovered since the mod's introduction. He even knows some locations and is willing to trade some maps for some emeralds. 
+You can find the archeologist at his work station, the Archeology Table. Or keep a look out for tents and old buildings.
