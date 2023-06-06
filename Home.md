@@ -1,5 +1,3 @@
-# Introduction
-
 ![Better Archeology Title](https://i.imgur.com/lXJZ69V.png)
 
 **Welcome to the BetterArcheology wiki!**
