@@ -2,6 +2,8 @@
 
 Better Archeology introduces a new Fossil System to Minecraft. In its core, it is inspired by Animal Crossing, where you can find parts of fossils and put them together over time to complete your collection of fossils.
 
+Collect them for bragging-rights, the adventure, decoration or just for their features.
+
 The fossils can be uncovered at their specific sites using a brush on [Fossiliferous Dirt](https://github.com/Pandarix/BetterArcheology/wiki/Blocks#fossiliferous-dirt).
 
 <img src="https://i.imgur.com/GdndZlj.png" width="50%" height="50%"><img src="https://github.com/Pandarix/BetterArcheology/assets/98489042/634f878d-f32a-4a23-a2b0-f81295d67c2d" width="40%" height="40%">
