@@ -9,7 +9,7 @@ Once you've found some, you may uncover [fossil parts](https://github.com/Pandar
 <img src="https://i.imgur.com/uquaf2l.png" width="5%" height="5%">
 
 Rotten Wood is found in structures as old as time itself. Who would have thought that the wood of trees long gone would survive this long? 
-Rotten Wood drops 
+Rotten Wood drops sticks if broken without silk-touch.
 
 
 # Mud Brick Additions
