@@ -1,3 +1,8 @@
+# Fossiliferous Dirt
+
+Fossiliferous Dirt is a new Block that can be brushed. It can be found in various fossil-specific structures.
+Once you've found some, you may uncover fossil parts to collect!
+
 # Rotten Wood
 
 Rotten Wood is found in structures as old as time itself. Who would have thought that the wood of trees long gone would survive this long? 
