@@ -15,3 +15,10 @@ Artifact Shards can be found by breaking pots or brushing suspicious sand. They 
 <img src="https://i.imgur.com/cytDfmh.png" width="8%" height="8%">
 
 Unidentified Artifacts are collected knowledge put together to a stone plate. Now, it only takes an Identifying Table to make sense of it.
+
+<img src="https://i.imgur.com/ZG9wLPs.png" width="10%" height="10%">
+
+Identified Artifacts act as a catalyst for ancient Enchantments like Enchanted Books do. Apply them to your Equipment using an Anvil.
+
+## Artifact Enchantments
+
