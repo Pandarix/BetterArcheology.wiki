@@ -1,5 +1,7 @@
 # Introduction
 
+![Better Archeology Title](https://i.imgur.com/lXJZ69V.png)
+
 **Welcome to the BetterArcheology wiki!**
 
 With the theme of archeology being introduced in the Minecraft 1.20 "Trails & Tales" Update, it has quickly become clear that Mojang sadly only took a small step into the big world that is archeology.
