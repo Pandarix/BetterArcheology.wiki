@@ -7,7 +7,7 @@ It outputs one of the [...] different Identified Artifact, each with their own s
 
 # Artifact Shards
 
-<img src="https://i.imgur.com/VK6PdH3.png" width="8%" height="8%">
+<img src="https://i.imgur.com/VK6PdH3.png" width="8%" height="8%"><img src="https://i.imgur.com/WqPJ4CS.png" width="15%" height="15%">
 
 Artifact Shards can be found by breaking pots or brushing suspicious sand. They are Fragments of knowledge that can be put together to craft...
 
