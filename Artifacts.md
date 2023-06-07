@@ -1,4 +1,5 @@
 # Archeology Table
+<img src="https://i.imgur.com/cc9u3Gi.png" width="10%" height="10%">
 
 The Archeology Table is used to analyse Unidentified Artifacts using any type of brush. 
 It can be crafted using 4 Wood Planks, a Brush and and Artifact Shards. 
