@@ -22,3 +22,15 @@ Identified Artifacts act as a catalyst for ancient Enchantments like Enchanted B
 
 ## Artifact Enchantments
 
+### Tunneling
+
+Tunneling is an Enchantment that breaks the block below the broken block (If the tool is right for the block and the block below is not way harder, e.g. Obsidian). It can be used to StripMine with ease!
+
+https://github.com/Pandarix/BetterArcheology/assets/98489042/509f53f6-5eba-4df5-8ec7-751f8f7e8857
+
+### Soaring Winds
+
+Soaring winds allows its user to get a startup-boost when using the Elytra without the need for Rockets! This is especially useful to take off or just jump small gaps like rivers or caves without wasting rockets.
+
+https://github.com/Pandarix/BetterArcheology/assets/98489042/0b183ed3-9f41-420f-a552-180a293be743
+
