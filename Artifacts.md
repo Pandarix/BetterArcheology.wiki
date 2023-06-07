@@ -1,48 +1,41 @@
-# Introduction # 
-
-Artifacts are powerful items, capable of significantly upgrading your gear and really pushing the player's capabilities. Artifacts act like enchantments with the aim to aid the player by providing features, that are useful or just a quality-of-life improvements.
-
-
-# Artifact Shards & Unidentified Artifacts # 
-
-When exploring the ancient structures left in the world, you will stumble upon Suspicious Sand [...], Gravel [...] and Dirt [...]. 
-Using a brush or the upgraded Versions [...] you have a small chance of finding Artifact Shards.
-
-9 Artifact shards can be crafted into an Unidentified Artifact, that can be analysed in the new Archeology Table.
-
-
-# Archeology Table #  
+# Archeology Table
 
 The Archeology Table is used to analyse Unidentified Artifacts using any type of brush. 
 It can be crafted using 4 Wood Planks, a Brush and and Artifact Shards. 
 It outputs one of the [...] different Identified Artifact, each with their own special powers.
 
+# Artifact Shards
 
+<img src="https://i.imgur.com/VK6PdH3.png" width="8%" height="8%">
 
-# Identified Artifacts #
+Artifact Shards can be found by breaking pots or brushing suspicious sand. They are Fragments of knowledge that can be put together to craft...
 
-### Penetrating Strike ### 
+# Unidentified / Identified Artifact 
 
-Pentetrating Strike is used on Swords and Sxes and partially ignores Protection Enchantments. The amount can be tweaked in the config.
+<img src="https://i.imgur.com/cytDfmh.png" width="8%" height="8%">
 
+Unidentified Artifacts are collected knowledge put together to a stone plate. Now, it only takes an Identifying Table to make sense of it.
 
-### Sea's Bounty ### 
+<img src="https://i.imgur.com/ZG9wLPs.png" width="10%" height="10%">
 
-Can be forged onto a fishing rod and adds new items to the fishing loot table, like music discs, horse armor, golden apples and very rarely even diamonds!!
+Identified Artifacts act as a catalyst for ancient Enchantments like Enchanted Books do. Apply them to your Equipment using an Anvil.
 
+## Artifact Enchantments
 
-### Soaring Winds ###
+### Tunneling
 
-Soaring Winds is used on a Elytra and helps you take off by getting some wind under your wings. useful for scaling trees or small canyons. 
-The amount of thrust can be tweaked in the config
+Tunneling is an Enchantment that breaks the block below the broken block (If the tool is right for the block and the block below is not way harder, e.g. Obsidian). It can be used to StripMine with ease!
 
+https://github.com/Pandarix/BetterArcheology/assets/98489042/509f53f6-5eba-4df5-8ec7-751f8f7e8857
 
-### Tunneling ###
+### Soaring Winds
 
-Tunneling can be applied to shovels and pickaxes and helps you strip mine and quickly dig tunnels. It breaks the block below the targeted block as well, though it's designed to not be exploited (like mining obsidian with stone tools).
+Soaring winds allows its user to get a startup-boost when using the Elytra without the need for Rockets! This is especially useful to take off or just jump small gaps like rivers or caves without wasting rockets. The amount of thrust can be tweaked in the config
 
+https://github.com/Pandarix/BetterArcheology/assets/98489042/0b183ed3-9f41-420f-a552-180a293be743
 
-### To be added ###
+### Penetrating Strike
 
+Penetrating Strike is used on Swords and Axes and partially ignores the effects of Protection Enchantments. The factor can be tweaked in the config.
 
-
+https://github.com/Pandarix/BetterArcheology/assets/98489042/17a720d6-c101-49e4-890e-cd602a7d4574
