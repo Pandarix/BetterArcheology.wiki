@@ -11,6 +11,7 @@ This update introduces many new features:
 
 1. [Artifacts](https://github.com/Pandarix/BetterArcheology/wiki/Artifacts)
 2. [Blocks](https://github.com/Pandarix/BetterArcheology/wiki/Blocks)
-3. [Items](https://github.com/Pandarix/BetterArcheology/wiki/Items)
-4. [Structures](https://github.com/Pandarix/BetterArcheology/wiki/Structures)
-5. [The Archeologist](https://github.com/Pandarix/BetterArcheology/wiki/The-Archeologist)
+3. [Fossils](https://github.com/Pandarix/BetterArcheology/wiki/Fossils)
+4. [Items](https://github.com/Pandarix/BetterArcheology/wiki/Items)
+5. [Structures](https://github.com/Pandarix/BetterArcheology/wiki/Structures)
+6. [The Archeologist](https://github.com/Pandarix/BetterArcheology/wiki/The-Archeologist)
